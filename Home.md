@@ -1,5 +1,6 @@
 Welcome to the SAM_Topologic wiki!
 ## Definition
+Topologic = SAM (Sustainable Analytical Model)
 CellComplex = Model  
 Cell = Space  
 Face = Face  
