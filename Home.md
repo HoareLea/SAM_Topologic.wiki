@@ -2,7 +2,7 @@ Welcome to the SAM_Topologic wiki!
 
 https://github.com/NonManifoldTopology/Topologic
 
-## Definition
+## Definitions
 Topologic = SAM (Sustainable Analytical Model)
 CellComplex = Model  
 Cell = Space  
@@ -10,8 +10,7 @@ Face = Face
 Wire = Polygon3D  
 Vertex = Polygon3D  
 
-## Implemented
+## Implementations
 We implemented an integrated workflow.
-
-We input faces to generate CellComplex and on successful completion, we output faces with an additional list with names for spaces. 
-We need to provide a list of spaces its point in space. Could be any point. This is to allow topologic name Cell.
+When inputting faces to generate a CellComplex and, after a successful completion, we now output the faces with an additional list of all of the names for the spaces.
+However is needed to provided a list of the spaces and their points, these could be any points. This is necessary in order for Topologic to recognize these as Cells.
